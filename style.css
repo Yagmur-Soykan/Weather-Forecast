@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    /* üstteki 2si, varsayılan dış ve iç kenar boşlukları sıfırlar.
+    Bu sayede tarayıcıların otomatik olarak eklediği boşluklar ortadan kaldırılır.*/
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing:border-box;
+    /* box sizing'de içeriğe dolgu ve cerceve eklendiğinde toplam boyut aynı kalır, 
+    iceriğin boyutları belirtilen yükseklik ve genisliğe göre ayarlanır. */
+}
+
+body{
+    background-color:#222 ;
+}
+
+.card{
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feba, #4f42a2 );
+    color:#fff; /* içine herhangi bir metin yazılırsa beyaz renk gözükecektir. */
+    margin:100px auto 0; /* auto 0 ile yatay eksende ortalanıyor. İlk baştaki 100px ise yukarıdan 100px boşluk bırakılacak anlamına geliyor.*/
+    border-radius:20px;
+    padding:40px 35px; /* üst ve alt kenarlar 40px, sağ ve sol kenarlar 35px*/
+    text-align:center;
+    
+    /* justify-content:center; /* içerdeki öğeleri yatay eksende ortalar*/
+    /* align-items:center;    /* içerdeki öğeleri dikey eksende ortalar */
+}
+
+.search{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    /*justfiy -- içindeki öğeleri yatay eksende öğeler arasında eşit boşluk bırakır.*/
+    align-items:center; /* öğeleri dikey eksende ortalar*/
+}
+
+.search input{
+    border:0;
+    outline:0;
+    background:#eef0f0;
+    color:#555;
+    padding:10px 25px;
+    height:60px;
+    border-radius:30px;
+    width:400px;
+    margin-right:10px;
+    font-size:18px;
+
+}
+
+.search button{
+    border:0;
+    outline:0;
+    background:#eef0f0;
+    border-radius:50%;
+    width:70px;
+    height:60px;
+    cursor:pointer;
+
+}
+
+.search button i{
+    font-size:20px;
+    color:rgb(92, 89, 89);
+    
+}
+
+.weather{
+    padding:20px;
+}
+
+.weather-icon{
+    width:180px;
+    height:180px;
+}
+
+.weather h1{
+    padding:10px; /* h1 etrafına 10px genişliğinde padding eklenir.*/
+    font-size:45px;
+    font-weight:400;
+
+}
+
+.weather h2{
+    font-weight:10;
+}
+
+.details{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    margin-top:50px;
+
+}
+
+.col{
+    display:flex; 
+    flex-direction:row; /* içindeki öğeleri yanyana sıralamak için */
+    align-items:center;
+    text-align:left;
+}
+.col img{
+    width:40px;
+}
+
+.humidity, .wind{
+    font-size:18px;
+    
+}
+
+.weather{
+    display:none;
+}
+
+.error{
+    text-align:center;
+    margin-top:25px;
+    font-size:20px;
+    display:none;
+}
